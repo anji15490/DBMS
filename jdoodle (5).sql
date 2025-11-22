@@ -1,0 +1,13 @@
+CREATE DATABASE CompanyDB;
+
+USE CompanyDB;
+
+CREATE TABLE Employees (
+    EmpID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Dept VARCHAR(50)
+);
+
+GRANT SELECT, INSERT, UPDATE ON Employees TO 'user1';
+
+REVOKE UPDATE ON Employees FROM 'user1';
